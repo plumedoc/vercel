@@ -1,5 +1,5 @@
 ---
-name: "vercel"
+name: "vercel-vercel"
 description: "Use when deploying, previewing, or managing a Vercel project from the command line or CI — installing the Vercel CLI, linking a project, running `vercel deploy` / `vercel dev`, managing environment variables, or wiring non-interactive token-based deploys into an agent or pipeline."
 ---
 
